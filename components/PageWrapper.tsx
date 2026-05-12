@@ -16,12 +16,12 @@ export default function PageWrapper({
   return (
     <div className="flex flex-col min-h-screen relative">
       {!isContactPage && (
-        <div className="fixed inset-0 pointer-events-none z-0 opacity-5">
+        <div className="fixed inset-0 pointer-events-none z-0 opacity-15">
           <Image
             src="/HIER_BACKGROUND_SYMBOL.png"
             alt="Background Symbol"
             fill
-            className="object-cover"
+            className="object-contain object-right-top"
             priority
           />
         </div>
