@@ -22,7 +22,8 @@
   }
 
   body {
-    @apply bg-white text-[#111] overflow-x-hidden;
+    @apply text-[#111] overflow-x-hidden;
+    background-color: transparent;
     line-height: 1.5;
   }
 
