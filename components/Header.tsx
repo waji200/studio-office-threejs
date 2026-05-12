@@ -1,6 +1,7 @@
 'use client';
 
 import Link from 'next/link';
+import Image from 'next/image';
 import { usePathname } from 'next/navigation';
 
 const navItems = ['Home', 'About', 'Services', 'Projects', 'Contact'];
@@ -17,7 +18,13 @@ export default function Header() {
   return (
     <header className="main-header">
       <Link href="/" className="logo">
-        innovation
+        <Image
+          src="/HIER_MAIN_LOGO.png"
+          alt="HIER Logo"
+          width={60}
+          height={40}
+          priority
+        />
       </Link>
 
       <nav className="flex gap-2 items-center">

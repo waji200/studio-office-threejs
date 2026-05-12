@@ -58,7 +58,11 @@
   }
 
   .main-header .logo {
-    @apply text-2xl font-black text-black tracking-tight;
+    @apply flex items-center justify-center h-full;
+  }
+
+  .main-header .logo img {
+    @apply h-auto w-auto max-h-12;
   }
 
   .nav-menu {
@@ -320,7 +324,11 @@
   }
 
   .footer-brand .logo {
-    @apply text-2xl font-black text-black tracking-tight mb-4;
+    @apply flex items-center justify-start mb-4;
+  }
+
+  .footer-brand .logo img {
+    @apply h-auto w-auto max-h-12;
   }
 
   .footer-brand p {

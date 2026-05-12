@@ -1,6 +1,7 @@
 'use client';
 
 import Link from 'next/link';
+import Image from 'next/image';
 import { ArrowUp } from 'lucide-react';
 
 export default function Footer() {
@@ -14,7 +15,14 @@ export default function Footer() {
         <div className="footer-grid">
           {/* Brand */}
           <div className="footer-brand">
-            <div className="logo">innovation</div>
+            <div className="logo">
+              <Image
+                src="/HIER_MAIN_LOGO.png"
+                alt="HIER Logo"
+                width={60}
+                height={40}
+              />
+            </div>
             <p>
               Strategic Design & Digital Innovation.<br/>Strategic innovation shaping future digital experiences.
             </p>
