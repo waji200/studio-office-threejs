@@ -24,7 +24,8 @@
       "Bash(curl -s http://localhost:3000/contact)",
       "Bash(git restore *)",
       "Bash(git add *)",
-      "Bash(git commit -m ' *)"
+      "Bash(git commit -m ' *)",
+      "Bash(git commit -m 'fix: remove body background to show background symbol *)"
     ]
   }
 }
